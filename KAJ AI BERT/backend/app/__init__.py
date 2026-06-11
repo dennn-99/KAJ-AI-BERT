@@ -1,1 +1,0 @@
-"""KAJ AI backend package."""
