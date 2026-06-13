@@ -1,0 +1,7 @@
+- [x] Update `frontend/lib/api.ts` base URL fallback dari port 80 ke 443
+- [x] Perbaiki error handling UI untuk:
+  - dataset kosong (validasi sebelum POST /api/training/samples)
+  - input uji kurang/kosong (validasi sebelum POST /api/analyze/text)
+  - endpoint training gagal (tampilkan error dengan jelas di UI)
+  - kasus fetch gagal (“Failed to fetch”) dengan pesan lebih jelas di UI
+- [ ] Jalankan build/lint dan sanity test fungsi tombol
